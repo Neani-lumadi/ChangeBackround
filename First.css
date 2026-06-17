@@ -1,0 +1,98 @@
+body {
+    text-align: center;
+    margin-top: 100px;
+    transition: background-color 0.5s;
+}
+
+nav {
+    background: purple;
+    padding: 10px 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-menu li {
+    margin: 0 15px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: lightblue;
+}
+
+.new-color {
+    background-color: lightblue;
+}
+.top-footer {
+    background-color: pink;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: lightskyblue;
+    border: none;
+    border-radius: 5px;
+}
+.light-blue {
+    background-color: lightblue;
+}
+contact {
+    background-color: pink;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.AboutUs {
+    text-align: center;
+     background-color: pink;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px; 
+
+}
+footer {
+text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background: purple;
+    color: white;
+    border-radius: 5px;
+}
+.Services {
+   text-align: center;
+     background-color: pink;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;  
+}
+footer {
+text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background: purple;
+    color: white;
+    border-radius: 5px;
+}
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background: purple;
+    color: white;
+    border-radius: 5px;
+}
